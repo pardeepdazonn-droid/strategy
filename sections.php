@@ -1,0 +1,10 @@
+<?php
+include("components/hero-section.php");
+include("about.php");
+include("services.php");
+include("testmonial.php");
+include("portfolio.php");
+include("teams.php");
+include("pricing.php");
+include("contact.php");
+?>
